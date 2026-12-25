@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inboxinjection"
+version = "0.1.0"
+description = "This project is an educational cybersecurity and email-security research package designed to explore Gmail authentication, Google API authorisation, token management and email integrity."
+requires-python = ">=3.10"
+dependencies = [
+    "gpsoauth>=1.0",
+    "requests>=2.28",
+    "selenium>=4.10",
+    "undetected-chromedriver>=3.5",
+]
+
+[project.scripts]
+inboxinjection = "inboxinjection.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
